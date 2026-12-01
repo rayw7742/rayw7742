@@ -20,8 +20,7 @@ I'm an **IT Professional** with a B.S. in Computer Science and a Minor in Cybers
 * 🔍 **Security Audit Project** – Audited system configurations and simulated attacks to evaluate vulnerabilities and propose mitigations.
 * 🦠 **Malware Analysis** – Used Kali Linux tools to reverse-engineer and analyze malware behavior.
 * 📊 **HR Data Dashboard** – Built a data visualization board to analyze and present employee trends.
-* 🤖 **Blind Maze Solver Robot** – Designed and programmed an autonomous robot using Arduino to demonstrate sensor-based movement and decision making.
-
+- 🤖 **[Blind Maze Solver Robot](https://github.com/rayw7742/blind-maze-solver-robot)** – Built an autonomous Arduino Uno robot using a 5-IR sensor array, right-hand-wall logic, and real-time `(x, y)` coordinate tracking to navigate unmapped mazes.
 ---
 
 ### 🎯 Goals
