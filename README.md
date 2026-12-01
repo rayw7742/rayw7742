@@ -33,7 +33,7 @@ I'm an **IT Professional** with a B.S. in Computer Science and a Minor in Cybers
 ### 📫 Let's Connect
 
 * 💼 [LinkedIn](https://www.linkedin.com/in/william-ray-56a2a9266/)
-* 📄 [Resume]([https://docs.google.com/document/d/1LZdV3tbvTNuu1hFqPO8808Ozji5EYDi0/edit?usp=sharing&ouid=109243668710879061898&rtpof=true&sd=true](https://docs.google.com/document/d/1yj4_OiYXLhb-fCq8todVOjUZxu4X0H4IK_KSz8CozEg/edit?usp=sharing))
+* 📄 [Resume]([https://docs.google.com/document/d/1LZdV3tbvTNuu1hFqPO8808Ozji5EYDi0/edit?usp=sharing&ouid=109243668710879061898&rtpof=true&sd=true](https://docs.google.com/document/d/1yj4_OiYXLhb-fCq8todVOjUZxu4X0H4IK_KSz8CozEg/edit?usp=sharing)
 * ✉️ rayw7742@gmail.com
 
 ---
