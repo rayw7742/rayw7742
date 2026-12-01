@@ -20,7 +20,7 @@ I'm an **IT Professional** with a B.S. in Computer Science and a Minor in Cybers
 * 🔍 **Security Audit Project** – Audited system configurations and simulated attacks to evaluate vulnerabilities and propose mitigations.
 * 🦠 **Malware Analysis** – Used Kali Linux tools to reverse-engineer and analyze malware behavior.
 * 📊 **HR Data Dashboard** – Built a data visualization board to analyze and present employee trends.
-* 🤖 **Arduino Robot** – Designed and programmed an autonomous robot using Arduino to demonstrate sensor-based movement and decision making.
+* 🤖 **Blind Maze Solver Robot** – Designed and programmed an autonomous robot using Arduino to demonstrate sensor-based movement and decision making.
 
 ---
 
